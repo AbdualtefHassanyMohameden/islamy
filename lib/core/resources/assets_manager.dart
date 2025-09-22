@@ -1,0 +1,39 @@
+abstract class ImageAssets{
+  static const String base = "assets/images";
+  static const String splashLogo = "$base/splash_logo.png";
+  static const String brandingImage = "$base/branding_image.png";
+  static const String islamiLogo = "$base/islami_logo.png";
+  static const String mostRecentCardImage = "$base/most_recent_card_image.png";
+  static const String suraNumberBgImage = "$base/sura_num_bg_image.png";
+  static const String suraDetailsPatternLeft = "$base/sura_details_pattern_left.png";
+  static const String suraDetailsPatternRight = "$base/sura_details_pattern_right.png";
+  static const String hadithCardBottomImage = "$base/hadith_card_bottom_image.png";
+  static const String hadithCardBgImage = "$base/hadith_card_bg_image.png";
+  static const String hadithTabBgImage = "$base/hadith_tab_bg_image.png";
+  static const String intro1 = "$base/intro1.png";
+  static const String intro2 = "$base/intro2.png";
+  static const String intro3 = "$base/intro3.png";
+  static const String intro4= "$base/intro4.png";
+  static const String intro5= "$base/intro5.png";
+  
+
+}
+
+abstract class IconAssets{
+  static const String base = "assets/images";
+static const String quran = "$base/quran_icon.png";
+static const String hadith = "$base/hadith_icon.png";
+static const String sebha = "$base/sebha_icon.png";
+static const String radio = "$base/radio_icon.png";
+static const String time = "$base/time.png";
+static const String selectedQuran = "$base/selected_quran_icon.png";
+static const String selectedHadith = "$base/selected_hadith_icon.png";
+static const String selectedSebha = "$base/selected_sebha_icon.png";
+static const String selectedRadio = "$base/selected_radio_icon.png";
+static const String selectedTime = "$base/selected_time_icon.png";
+}
+
+
+abstract class SvgAssets{
+
+}
