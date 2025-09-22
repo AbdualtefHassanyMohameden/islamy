@@ -1,2 +1,2 @@
 # islamy
-https://github.com/user-attachments/assets/4d975263-3939-4ee6-b00a-9a590d6a5e1d
+https://github.com/user-attachments/assets/1fb80376-d8b7-47ac-a745-c4ddafff7cc2
